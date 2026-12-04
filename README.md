@@ -5,7 +5,7 @@
 [![Database](https://img.shields.io/badge/Database-Supabase%20PostgreSQL-3ECF8E?logo=supabase)](https://supabase.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**BookMySlot** is a full-stack, enterprise-grade appointment booking and resource scheduling management web platform. It delivers real-time slot locking, seamless Stripe payments with webhook lifecycle events, role-based Customer & Admin dashboards, interactive revenue and service analytics, and resilient cold-start handling.
+**BookMySlot** is a full-stack, enterprise-grade appointment booking and resource scheduling management web platform. It delivers real-time slot locking, seamless Stripe payments with webhook lifecycle events, role-based Customer & Admin dashboards, interactive revenue and service analytics, and resilient cold-start handling
 
 ---
 
@@ -35,11 +35,11 @@
 ## ✨ Key Features
 
 - **Double-Booking Immunity**: Uses PostgreSQL atomic transactions with row-level locks (`SELECT ... FOR UPDATE`) to prevent concurrent booking conflicts.
-- **Stripe Checkout & Webhooks**: Supports frictionless payment flows with HMAC-SHA256 signature verification and idempotency handling.
-- **Role-Based Access Control (RBAC)**: Distinct permissions and token-secured navigation for Customers and Administrators.
+- **Stripe Checkout & Webhooks**: Supports frictionless payment flows with HMAC-SHA256 signature verification and idempotency handling
+- **Role-Based Access Control (RBAC)**: Distinct permissions and token-secured navigation for Customers and Administrators
 - **Service & Slot Lifecycle Management**:
   - Soft deactivation and reactivation of services.
-  - Granular slot generation with custom dates, start/end windows, and status tracking (`available`, `booked`, `blocked`).
+  - Granular slot generation with custom dates, start/end windows, and status tracking (`available`, `booked`, `blocked`)
 - **Rescheduling & Cancellation Rules**: Automated business logic ensuring schedule changes respect policy windows (e.g., cancellation frees the slot immediately).
 - **Interactive Analytics**: Data visualization using Recharts for booking trends, revenue distributions, and popular services.
 - **Resilient Cloud Architecture**:
